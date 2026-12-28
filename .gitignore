@@ -16,3 +16,6 @@ venv/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Local dataset backup
+data/original_logs.csv
